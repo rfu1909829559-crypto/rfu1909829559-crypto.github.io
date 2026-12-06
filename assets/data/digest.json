@@ -1,40 +1,40 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "items": [
     {
-      "title": "MiniMax Launches M4 Flagship With 2.74 Trillion Parameters and Million-Token Context",
-      "source": "TechNode",
-      "summary": "MiniMax released M4, a native multimodal flagship model with 2.74 trillion total parameters, 66 billion activated per token and a one-million-token context window. Available through MiniMax Code and its API, the model targets long-running software engineering, professional knowledge work, computer use and creative production. Its MFlashKV design shifts much of the attention cache to SSD storage to reduce dependence on high-bandwidth memory, while deployment is optimized for Huawei Ascend 950DT and T-Head Zhenwu M890 chips. API pricing is USD 0.80 per million input tokens and USD 3.10 per million output tokens, with cached inputs at USD 0.05. MiniMax says weights will follow internal and third-party safety evaluations.",
-      "impact": "The release shows Chinese labs competing on agentic coding and long-context reasoning while engineering around constrained advanced-chip supply. Cheap cached tokens and domestic hardware support could accelerate enterprise adoption, though independent benchmarks and open weights remain pending.",
-      "url": "https://technode.com/2026/12/04/minimax-launches-m4-flagship-model-with-million-token-context-and-domestic-chip-support/"
+      "title": "Nvidia Delays Quarterly Filing, Discloses Material Internal-Control Weakness",
+      "source": "Reuters via Yahoo Finance",
+      "summary": "Nvidia filed a notice on December 4 saying it would miss the deadline for its third-quarter 10-Q while its board continues an independent investigation into CEO Jensen Huang and possible export-control violations. The company said senior management failed to set an appropriate tone at the top and did not disclose relationships required by its code of conduct, leaving material weaknesses in financial-reporting controls. It said PwC's earlier internal-control opinion should no longer be relied upon, although previously issued results were not misstated. Shares fell about 8% during the session and a further 3.5% after hours. Huang is due to testify again on December 10.",
+      "impact": "The delay turns a governance scandal into a disclosure and compliance problem for the company at the center of AI chip supply. Investors lose the detailed risk disclosures a 10-Q provides, and regulators may examine whether export controls were enforced.",
+      "url": "https://finance.yahoo.com/news/nvidia-likely-delay-quarterly-financial-161325786.html"
     },
     {
-      "title": "Google Releases MedGemma 2 Open Health Model With Clinical Tool Use and Offline Mode",
+      "title": "Alibaba Opens Qwen4-35B-A3B, a Multimodal Model With One-Million-Token Context",
+      "source": "Silicon AI News",
+      "summary": "Alibaba's Qwen team released Qwen4-35B-A3B under the Apache 2.0 licence, the first open-weight model in the Qwen4 family. The native multimodal mixture-of-experts model accepts text, images and video and supports 1,048,576-token context. About 3 billion of 35 billion core parameters activate per token; with embeddings and a prediction head the checkpoint totals roughly 57 billion parameters. Artificial Analysis scores it 25 on its Intelligence Index, versus 20 for comparable open models, and puts the average task cost at USD 0.55, about six times cheaper than Qwen3.8-27B. The tester also found it slower and more verbose than peers. Cloud API pricing is USD 0.06 per million input tokens and USD 0.36 per million output tokens.",
+      "impact": "Business-friendly open weights let enterprises run long-context, multimodal AI locally without sending data to a vendor API, intensifying competition with closed models. Independent tests show speed and verbosity trade-offs, so buyers should benchmark on their own workloads before deploying.",
+      "url": "https://siliconainews.com/stories/alibaba-qwen4-35b-a3b-open-model"
+    },
+    {
+      "title": "Fake Telegram Exploit PoC Delivered Epsilon Stealer Through PyPI",
+      "source": "SafeDep",
+      "summary": "SafeDep disclosed a campaign in which a GitHub repository posing as a proof of concept for CVE-2026-148392, a Telegram Desktop remote-code-execution flaw, delivered the Epsilon Stealer infostealer. The CVE does not exist. The repository's requirements.txt pinned pyparserdecode, a PyPI package that overwrote the real pyparsing package. Any import then read a PowerShell command hidden in a JPEG's APP13 section and launched the stealer, which took browser passwords and cookies, crypto wallets and Discord and Telegram sessions. PyPI quarantined pyparserdecode and a replacement, py-parsedecode, on December 4-5, but the same operator had run similar npm typosquat waves since May.",
+      "impact": "The attack targets the people most likely to test new exploit code, turning routine security research into a credential-theft event. It also shows that package namespaces and pinned dependencies are an untrusted execution path, especially when PoCs run on daily-use machines.",
+      "url": "https://safedep.io/blog/pyparserdecode-fake-telegram-cve-epsilon-stealer"
+    },
+    {
+      "title": "Chrome to Stop Trusting P-256 Certificate Authority Keys in 2027",
       "source": "Google",
-      "summary": "Google released MedGemma 2, an open model for health AI developers built on Gemma 4 and trained on an expanded body of clinical knowledge. The 26B mixture-of-experts version activates about 4B parameters per token for server or local hosting, while the E4B variant is designed for phones, tablets and offline clinic workstations. New native capabilities let applications query electronic health records using FHIR, generate code that evaluates clinical scores from guidelines, and cite PubMed or hospital protocols so clinicians can verify answers. MedGemma 2 is available on Hugging Face, LiteRT-LM, llama.cpp, Ollama, Unsloth, MLX and Google Cloud Model Garden.",
-      "impact": "Open, locally deployable health models let hospitals adapt tools to local guidelines and languages without sending patient data to a cloud API. That could widen access in under-resourced settings, but clinical validation and human oversight remain essential.",
-      "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+      "summary": "Google's Chrome Security Team announced on December 3 that, from March 15, 2027, Chrome will stop trusting certificate authority keys that use ECDSA P-256 (secp256r1). Sites whose TLS chains include such a CA key will need a replacement certificate from a non-P-256 CA, ideally one compliant with CNSA 1.0, or visitors will see a full-page warning. Google said it had contacted all CAs using affected keys but did not name them, and strongly encouraged operators to move their own server keys off P-256 and adopt hybrid X25519MLKEM768 key agreement. Chrome also plans to support Merkle Tree Certificates early next year as part of a wider post-quantum migration. Mozilla separately said it is phasing out P-256 certificates without a fixed deadline.",
+      "impact": "This is one of the first concrete browser responses to warnings about AI-assisted advances in cryptography. A hard deadline forces a large PKI migration, and enterprises must inventory certificate chains now or face widespread browser warnings.",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
     },
     {
-      "title": "CISA Adds Azure API Management and Two PingIDM Flaws to Exploited-Vulnerability Catalog",
-      "source": "CISA",
-      "summary": "CISA added three vulnerabilities to its Known Exploited Vulnerabilities catalog on December 4, citing evidence of active attacks. CVE-2026-139934 is a critical incorrect-authorization flaw in Microsoft Azure API Management Classic that lets an unauthenticated remote attacker perform administrative operations, including secrets management. Ping Identity flaws CVE-2026-80325 and CVE-2026-80326 let an authenticated user execute scripts through policy validation and a lower-privileged user bypass field-level controls when copying managed objects. Federal civilian agencies must remediate by December 7 and check for prior compromise under Binding Operational Directive 26-04.",
-      "impact": "API gateways and identity servers sit at the center of cloud estates, so flaws there can expose keys, tokens and entire login systems. The three-day federal deadline and required forensic triage signal that patching alone is no longer an adequate response.",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
-    },
-    {
-      "title": "Critical TeamCity Flaw Lets Attackers Impersonate Build Agents as Exploits Are Reported",
-      "source": "JetBrains",
-      "summary": "JetBrains disclosed CVE-2026-136858, a critical authentication bypass in all TeamCity On-Premises versions that lets an unauthenticated attacker with HTTP(S) access pose as a trusted build agent, intercept builds, read secrets, falsify results and publish tampered artifacts. Researcher Jiawei Guo reported it privately on November 24. Fixes shipped in 2026.1.7, 2026.2.3 and 2026.3, with a no-restart patch plugin for 2021.2 and later; TeamCity Cloud is already protected. JetBrains says it has seen no exploitation in its own telemetry, but watchTowr told SecurityWeek its honeypots were attacked about a day after disclosure.",
-      "impact": "CI servers hold signing keys, cloud tokens and deployment credentials, so agent impersonation can become a software supply-chain foothold. Predictable agent IDs make attacks easy, and the gap between disclosure and exploitation leaves little patching time.",
-      "url": "https://jb.gg/ezueea"
-    },
-    {
-      "title": "Reddit Withdraws Appeal, Making GBP 14.47 Million Children's Privacy Fine Final",
-      "source": "ICO",
-      "summary": "The UK Information Commission said on December 4 that Reddit has withdrawn its appeal against a GBP 14.47 million penalty issued in February, ending tribunal proceedings and making the fine final and payable in full. The regulator found Reddit had no robust age assurance despite terms barring users under 13, leaving no lawful basis for processing their personal data, and had failed to complete a children's data protection impact assessment before January 2025. General Counsel Binnie Goh said platforms cannot leave the door open to children and then claim they were not supposed to enter. Reddit introduced age checks in July 2025.",
-      "impact": "An unchallenged decision turns the ICO's reasoning on self-declared ages and missing impact assessments into settled expectation for any service likely to be used by children. With new under-16 social media legislation expected, platforms face converging privacy and safety pressure.",
-      "url": "https://www.ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/12/reddit-withdraws-appeal-and-accepts-1447m-fine-for-childrens-privacy-failures"
+      "title": "Woolworths Discloses Breach of Database With 14 Million Customer Records",
+      "source": "ABC News",
+      "summary": "Woolworths Group said on December 4 that cyber criminals had gained unauthorized access to a customer database containing about 14 million Australian member and customer records. Exposed fields include names, dates of birth, addresses, email addresses, phone numbers and Everyday Rewards card numbers. The company said credit card details, bank details, passwords, transaction histories and government IDs were not affected, and New Zealand customers were unaffected. Woolworths contained the database and restricted access to the Everyday Rewards app and website while it investigates with external experts. It notified the Australian Cyber Security Centre and the privacy commissioner, and CEO Amanda Bardwell apologized, saying no ransom demand had been received.",
+      "impact": "With roughly one in two Australians potentially in scope, the incident could rank among the country's largest breaches. The data is well suited to targeted phishing and identity fraud, and it will test Australia's notification regime and retailers' justification for collecting and retaining loyalty data.",
+      "url": "https://newsapp.abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078"
     }
   ]
 }
