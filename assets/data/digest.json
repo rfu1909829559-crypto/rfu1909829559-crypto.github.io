@@ -2,39 +2,39 @@
   "updated": "2026-12-06",
   "items": [
     {
-      "title": "Nvidia Delays Quarterly Filing, Discloses Material Internal-Control Weakness",
-      "source": "Reuters via Yahoo Finance",
-      "summary": "Nvidia filed a notice on December 4 saying it would miss the deadline for its third-quarter 10-Q while its board continues an independent investigation into CEO Jensen Huang and possible export-control violations. The company said senior management failed to set an appropriate tone at the top and did not disclose relationships required by its code of conduct, leaving material weaknesses in financial-reporting controls. It said PwC's earlier internal-control opinion should no longer be relied upon, although previously issued results were not misstated. Shares fell about 8% during the session and a further 3.5% after hours. Huang is due to testify again on December 10.",
-      "impact": "The delay turns a governance scandal into a disclosure and compliance problem for the company at the center of AI chip supply. Investors lose the detailed risk disclosures a 10-Q provides, and regulators may examine whether export controls were enforced.",
-      "url": "https://finance.yahoo.com/news/nvidia-likely-delay-quarterly-financial-161325786.html"
+      "title": "AWS Project C2 Uses Theorem Proving to Catch Bugs Frontier Models Miss",
+      "source": "About Amazon / AWS",
+      "summary": "AWS detailed Project Code Confidence (C2), a neuro-symbolic bug hunter that pairs coding agents with automated reasoning. An agent reads code and documentation to infer intended behaviour; the Lean theorem prover and bounded model checking then test that intent across millions of event orderings. AWS says it found more than 800 reproducible bugs in 22 widely used open-source projects, spanning race conditions and thread-safety defects, and shared fixes with maintainers. The same technique is being applied to Aurora, DynamoDB and Elastic Block Store. Access is gated to a limited set of customers, with expansion planned.",
+      "impact": "It draws a concrete line between code generation and correctness: as agents write more code, verification rather than a bigger model may be the binding constraint. The reproduce-then-prove loop is a template for teams shipping concurrent systems, though access is limited and all results are AWS-reported.",
+      "url": "https://aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss"
     },
     {
-      "title": "Alibaba Opens Qwen4-35B-A3B, a Multimodal Model With One-Million-Token Context",
-      "source": "Silicon AI News",
-      "summary": "Alibaba's Qwen team released Qwen4-35B-A3B under the Apache 2.0 licence, the first open-weight model in the Qwen4 family. The native multimodal mixture-of-experts model accepts text, images and video and supports 1,048,576-token context. About 3 billion of 35 billion core parameters activate per token; with embeddings and a prediction head the checkpoint totals roughly 57 billion parameters. Artificial Analysis scores it 25 on its Intelligence Index, versus 20 for comparable open models, and puts the average task cost at USD 0.55, about six times cheaper than Qwen3.8-27B. The tester also found it slower and more verbose than peers. Cloud API pricing is USD 0.06 per million input tokens and USD 0.36 per million output tokens.",
-      "impact": "Business-friendly open weights let enterprises run long-context, multimodal AI locally without sending data to a vendor API, intensifying competition with closed models. Independent tests show speed and verbosity trade-offs, so buyers should benchmark on their own workloads before deploying.",
-      "url": "https://siliconainews.com/stories/alibaba-qwen4-35b-a3b-open-model"
+      "title": "Sierra Says Codex Delivered a Three-Month Permissions Overhaul in Two Days",
+      "source": "OpenAI Customer Stories",
+      "summary": "Sierra published an account of building its internal AI platform Pinecone on Codex's app server instead of a custom agent harness, getting an end-to-end cloud agent running in one week. Once adoption passed 90% of the company, an engineer used Codex to add role-based access control across 80 permissions: sub-agents produced more than 100 pull requests and roughly 50,000 lines of code in parallel, then an orchestrator checked each PR with browser tools and returned a testing matrix. The engineer estimated the work would otherwise have taken at least a quarter.",
+      "impact": "The unit of value is the whole workflow, plan, parallel implementation and independent browser verification, not raw lines of code. It shows agent harnesses becoming shared infrastructure. Treat the 3-month-to-2-day figure as a vendor-published customer estimate; the story gives no code-quality or test-coverage data.",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex/"
     },
     {
-      "title": "Fake Telegram Exploit PoC Delivered Epsilon Stealer Through PyPI",
-      "source": "SafeDep",
-      "summary": "SafeDep disclosed a campaign in which a GitHub repository posing as a proof of concept for CVE-2026-148392, a Telegram Desktop remote-code-execution flaw, delivered the Epsilon Stealer infostealer. The CVE does not exist. The repository's requirements.txt pinned pyparserdecode, a PyPI package that overwrote the real pyparsing package. Any import then read a PowerShell command hidden in a JPEG's APP13 section and launched the stealer, which took browser passwords and cookies, crypto wallets and Discord and Telegram sessions. PyPI quarantined pyparserdecode and a replacement, py-parsedecode, on December 4-5, but the same operator had run similar npm typosquat waves since May.",
-      "impact": "The attack targets the people most likely to test new exploit code, turning routine security research into a credential-theft event. It also shows that package namespaces and pinned dependencies are an untrusted execution path, especially when PoCs run on daily-use machines.",
-      "url": "https://safedep.io/blog/pyparserdecode-fake-telegram-cve-epsilon-stealer"
+      "title": "MCP Reference Servers 2.7.0 Patch 32 Security Advisories, Five Critical",
+      "source": "Model Context Protocol / GitHub",
+      "summary": "The MCP reference-server release 2.7.0 shipped patched npm and PyPI packages on December 5, fixing 32 advisories: five critical, 11 high, nine medium and seven low. All five critical flaws sit in mcp-server-git, where a crafted repository can make the server run repository-defined programs such as gpg.program or submodule filter drivers. High-severity issues break repository confinement using symlinks, hard links and fake Git directories; other fixes cover filesystem read-only bypasses, fetch-server memory exhaustion and a memory-server path change. Older versions remain affected.",
+      "impact": "Git, filesystem and fetch servers are the default tool surface for many coding agents, so this is an urgent inventory and upgrade task rather than a theoretical risk. It follows the 11-28 reference-server disclosures with a much larger patched set, showing how quickly agent toolchains accumulate exploitable edge cases.",
+      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0"
     },
     {
-      "title": "Chrome to Stop Trusting P-256 Certificate Authority Keys in 2027",
-      "source": "Google",
-      "summary": "Google's Chrome Security Team announced on December 3 that, from March 15, 2027, Chrome will stop trusting certificate authority keys that use ECDSA P-256 (secp256r1). Sites whose TLS chains include such a CA key will need a replacement certificate from a non-P-256 CA, ideally one compliant with CNSA 1.0, or visitors will see a full-page warning. Google said it had contacted all CAs using affected keys but did not name them, and strongly encouraged operators to move their own server keys off P-256 and adopt hybrid X25519MLKEM768 key agreement. Chrome also plans to support Merkle Tree Certificates early next year as part of a wider post-quantum migration. Mozilla separately said it is phasing out P-256 certificates without a fixed deadline.",
-      "impact": "This is one of the first concrete browser responses to warnings about AI-assisted advances in cryptography. A hard deadline forces a large PKI migration, and enterprises must inventory certificate chains now or face widespread browser warnings.",
-      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+      "title": "Tencent Open-Sources Apexio-1.0, Cutting Robot Slow-Thinking Cost by 74%",
+      "source": "QbitAI via Tencent News",
+      "summary": "Tencent Robotics X, Futian Lab and the Hunyuan team released Hy-Embodied-Apexio-1.0 with code, models and a project page. The layered stack keeps an always-on perception-action layer running while on-demand fast and slow cognition and a reflexive execution layer handle planning and control; a router sends only unexpected cases to the slow model. In four-round real-robot trials it matched a fixed five-second polling baseline at 95% success while using about 74% fewer slow-cognition input tokens per minute. In three 30-minute memory-persistent runs it scored 3/3 against 1/3 for the harness VLA baseline, and it averaged 79.4% on RoboTwin 2.0.",
+      "impact": "The result reframes embodied efficiency as an architecture problem: wake the expensive model only when prediction error or task progress demands it. That maps directly onto agent-harness cost control in software, and the open release makes the claim checkable. The 95% figure matches the baseline rather than improving on it, and the team reports the numbers itself.",
+      "url": "https://news.qq.com/rain/a/20261204A0629B00"
     },
     {
-      "title": "Woolworths Discloses Breach of Database With 14 Million Customer Records",
-      "source": "ABC News",
-      "summary": "Woolworths Group said on December 4 that cyber criminals had gained unauthorized access to a customer database containing about 14 million Australian member and customer records. Exposed fields include names, dates of birth, addresses, email addresses, phone numbers and Everyday Rewards card numbers. The company said credit card details, bank details, passwords, transaction histories and government IDs were not affected, and New Zealand customers were unaffected. Woolworths contained the database and restricted access to the Everyday Rewards app and website while it investigates with external experts. It notified the Australian Cyber Security Centre and the privacy commissioner, and CEO Amanda Bardwell apologized, saying no ransom demand had been received.",
-      "impact": "With roughly one in two Australians potentially in scope, the incident could rank among the country's largest breaches. The data is well suited to targeted phishing and identity fraud, and it will test Australia's notification regime and retailers' justification for collecting and retaining loyalty data.",
-      "url": "https://newsapp.abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078"
+      "title": "Sunday Reports Memo Folding 1,860 Garments in 20 Real Homes",
+      "source": "Robotica Guide (citing Sunday Robotics)",
+      "summary": "Sunday Robotics published first results from its Memo home-robot beta: across 20 previously unseen homes over several weeks, Memo ran 121 laundry-folding missions and handled 1,860 garments using one ACT-2 model with no per-home post-training. The company says a teleoperator was in control for just 0.2% of task time, interventions averaged under three minutes, and there were no mechanical failures. Voice commands became the way to start 91% of jobs within the first week.",
+      "impact": "Unfamiliar homes are a harder generalization test than staged labs, and publishing a teleoperation share is a useful disclosure. But 99.8% measures time without remote control, not fold quality: no success rate, failure count or intervention count was released, and the robot is not for sale.",
+      "url": "https://roboticaguide.com/sunday-memo-robot-beta-99-8-autonomy-20-homes"
     }
   ]
 }
