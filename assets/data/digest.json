@@ -1,40 +1,40 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "items": [
     {
-      "title": "Google DeepMind Unveils Gemini Titanium, a Frontier Cyber-Defense Model",
+      "title": "Google Launches Gemini Helium, Cutting Coding Costs by Up to 30%",
       "source": "Google (Official Blog)",
-      "summary": "Google DeepMind introduced Gemini Titanium on December 16, a frontier cybersecurity model built for end-to-end cyber defense and trained in collaboration with security firm Wiz. It covers vulnerability discovery, exploit validation, penetration testing, patching, malware reverse engineering, security operations and AI red-teaming. In a 48-hour early test with five research teams, participants found and reported more than 100 zero-days in critical internet systems, all now in responsible disclosure. In Chromium tests it surfaced five times as many verified flaws as peer models, including 140 previously unknown bugs, and produced higher-quality patches in over 97% of cases. Because the model could aid attackers too, access is limited to vetted partners through the tightly controlled Fairwind Beacon tier.",
-      "impact": "It marks frontier labs moving from general assistants into specialized, gated models with offensive capability. Restricted access and coordinated disclosure set a precedent for dual-use AI, while the sheer volume of discovered flaws raises pressure on defenders to patch faster and on vendors to fund security research.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+      "summary": "Google released Gemini Helium on December 18, a model built for speed, efficiency and high-volume workflows including coding, document analysis, video and parallel subagents. At its default thinking setting it matches Gemini Hydrogen's top intelligence score while using over 40% fewer output tokens. In internal live coding tests it cut estimated costs by 20% to 30% at medium thinking and finished coding turns up to twice as fast at the highest setting. It scored 55 on the Artificial Analysis Intelligence Index v5.1, up from 50 for Hydrogen. Priced at $1.50 per million input tokens and $7.50 per million output tokens with a one-million-token context window, Helium is rolling out across the Gemini API, AI Studio, Antigravity, Gemini for business, the Gemini app and Google Search.",
+      "impact": "Google is competing on cost per task rather than raw capability, targeting developers running large volumes of agentic work. Cheaper, faster subagents could accelerate adoption of multi-agent coding pipelines and put further price pressure on OpenAI and Anthropic as frontier labs fight for developer mindshare.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
     },
     {
-      "title": "Trump Says Amazon and Microsoft Will Join White House Superintelligence Accord",
-      "source": "Reuters (via Investing.com)",
-      "summary": "US President Donald Trump said on December 16 that Amazon and Microsoft will sign the White House Accord on Super Intelligence, expanding the voluntary pact from six signatories to eight. The agreement, first signed in September by Google, Anthropic, Meta, Nvidia, OpenAI and SpaceX, is not legally binding but Trump calls it morally binding. It asks companies to build four layers of controls, including internal monitoring of model capabilities and alignment around cyber, bio and chemical risks, dedicated safety teams, independent third-party audits and an independent board committee. Amazon said the focus on internal controls and oversight matches how it already works; Microsoft president Brad Smith said the company is committed to implementing the accord. Trump did not say whether the two newcomers face the same December 31 and January 31 deadlines.",
-      "impact": "Adding the two largest cloud providers gives the voluntary framework near-full coverage of the US AI stack without new legislation. It strengthens the case for industry self-regulation, but the absence of legal force and unclear timelines leave accountability questions open.",
-      "url": "https://www.investing.com/news/stock-market-news/trump-says-amazon-microsoft-will-be-allowed-to-sign-white-house-accord-5091367"
+      "title": "Mistral Releases Open-Weight Mistral 5 Nano and Flash Previews",
+      "source": "Mistral AI (Official News)",
+      "summary": "Mistral AI released preview versions of Mistral 5 Nano and Mistral 5 Flash on December 17, the first models in its Mistral 5 series, nicknamed NemoChonks. Both were pre-trained with NVIDIA and the Nemotron Coalition, with Mistral handling post-training. Flash has 422 billion total parameters with 24 billion active; Nano has 95 billion total with 6.7 billion active and is designed to run on a single Hopper GPU. Both support text and image input, a one-million-token context window and three reasoning levels. Weights are on Hugging Face under the modified-MIT Mistral Ecosystem Open-Weight 5 license, with API prices from $0.105 per million input tokens for Nano.",
+      "impact": "The releases push frontier-class performance into downloadable models that smaller teams can host themselves, strengthening Europe's open-weight position. Nano's single-GPU footprint and low prices lower the barrier to on-premise and sovereign AI deployments.",
+      "url": "https://mistral.ai/news/mistral-5/"
     },
     {
-      "title": "CISA Adds Exploited VMware vCenter and ONLYOFFICE Flaws, Both Scoring 9.8",
-      "source": "CISA",
-      "summary": "CISA added two vulnerabilities to its Known Exploited Vulnerabilities catalog on December 15, setting a federal remediation deadline of December 18. CVE-2026-123903 (CVSS 9.8) is an improper-authentication flaw in the VMware Directory Service (vmdir) of Broadcom's vCenter Server. An unauthenticated attacker with network access can bypass authentication and perform privileged directory operations, including creating administrator accounts and reading sensitive vCenter single sign-on information. Broadcom patched it in VMSA-2026-0011 on November 24 with no workaround. CVE-2026-142119 (CVSS 9.8) affects ONLYOFFICE Workspace 12.8 and earlier running on Linux with Mono: the login page fails to validate ViewState integrity, letting unauthenticated attackers execute commands as the service account. Version 12.9.0 fixes it.",
-      "impact": "Both flaws sit in widely deployed enterprise infrastructure and enable full administrative takeover, so exposed systems should be treated as possibly compromised. The short deadline underscores how fast attackers weaponize edge appliances and collaboration servers.",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+      "title": "Cisco Warns of Actively Exploited CVSS 10 Firewall VPN RCE Flaw",
+      "source": "Cisco (Security Advisory)",
+      "summary": "Cisco disclosed CVE-2026-131524 on December 16, a critical flaw in the VPN web server of Secure Firewall ASA and Secure FTD software. Improper handling of an internal buffer lets an unauthenticated remote attacker send crafted HTTP requests to trigger a heap overflow, causing a denial of service or arbitrary code execution as root and complete device compromise. The flaw affects devices with IKEv2 remote access VPN client services or SSL VPN enabled; Cisco Secure FMC is not affected. Cisco's PSIRT confirmed active exploitation dating to November 2026. No workarounds exist, so customers must upgrade to fixed releases.",
+      "impact": "A perfect-score, no-login remote code execution bug in internet-facing VPN concentrators is a prime target for ransomware crews and state actors. With no workaround and confirmed in-the-wild use, patching exposed firewalls becomes urgent.",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV"
     },
     {
-      "title": "Dirty Wrap Linux Kernel Flaw Lets Local Users Gain Root and Escape Docker",
-      "source": "LinuxSecurity",
-      "summary": "Researchers disclosed Dirty Wrap (CVE-2026-145930), a flaw in the Linux kernel's kernel TLS (kTLS) subsystem that lets a local, unprivileged user overwrite the in-memory page cache of files they can only read. By altering the cached copy of a setuid binary such as /bin/su, an attacker can get a root shell without changing anything on disk. The bug, introduced in kernel 4.20 in December 2018, affects kTLS and requires the attacker to already run code locally; it is not remotely exploitable on its own. Researcher Juan Agustin Niccolini reported root access across six major distributions and escape from default Docker containers on Ubuntu 22.04 and 24.04 where kTLS was loaded. Stable fixes landed December 14 in 6.1.195, 6.6.165, 6.12.122, 6.18.68 and 7.3.9.",
-      "impact": "Shared servers, CI runners and container hosts are the main risk because untrusted code often runs there. The in-memory nature means disk checks and reboots do not prove a system was never compromised, so patching must be paired with incident review.",
-      "url": "https://linuxsecurity.com/features/dirty-wrap-linux-privilege-escalation"
+      "title": "Barracuda Confirms Zero-Day Command Injection in Email Security Gateway",
+      "source": "Barracuda Networks (Security Advisory)",
+      "summary": "Barracuda disclosed CVE-2026-151754 on December 16, an unauthenticated command injection flaw in the web interface of its Email Security Gateway appliance. A component fails to enforce authentication and mishandles data from the appliance's own log files, so an attacker with network access can insert crafted log content and trigger arbitrary command execution as root. Barracuda confirmed exploitation against a limited number of appliances, with attackers installing persistent files and deleting log entries, and published indicators of compromise on December 18. Patch BNSF-40690 was deployed automatically; users on firmware 9.1 or earlier must upgrade to 9.4.0.033.",
+      "impact": "A compromised security appliance is especially dangerous because it sits in the mail path and is implicitly trusted. The incident echoes a 2023 ESG compromise, renewing questions about appliance hardening and how fast vendors disclose active abuse.",
+      "url": "https://trust.barracuda.com/security/cve-2026-151754"
     },
     {
-      "title": "EU Fines TikTok EUR 1.91 Billion Over Addictive Design and Orders Overhaul",
-      "source": "European Commission (Official Press Release)",
-      "summary": "The European Commission fined TikTok EUR 1.91 billion on December 17 for breaching the Digital Services Act by neglecting the harmful effects of its addictive design on users, especially minors and vulnerable adults. Regulators cited infinite scroll, autoplay, short videos and highly personalized feeds that drive compulsive use, noting that users can easily watch over 500 videos a day and 15% of minors in the EU spend more than four hours daily on the app. The Commission found TikTok failed both to assess these systemic risks and to mitigate them effectively, with screen-time tools judged inadequate. TikTok must disable key addictive features, add real screen-time breaks and block night-time use by minors. It has until the end of May 2027 to submit an action plan; TikTok says it will appeal.",
-      "impact": "The largest DSA penalty to date shifts enforcement from content takedowns toward product architecture, forcing platforms to redesign engagement mechanics. It signals similar scrutiny for other recommendation-driven services and may push regulators worldwide toward design-level accountability.",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+      "title": "UK Tax Authority Reprimanded After Breach Exposed 8.5 Million People's Data",
+      "source": "MLex",
+      "summary": "Britain's Information Commissioner's Office reprimanded HM Revenue & Customs on December 18 after a cyberattack exposed the personal data of about 8.5 million people. The regulator found HMRC had failed to put appropriate security measures in place, with an attacker exploiting a vulnerability in its systems that had remained unpatched for almost six years. The ICO decided against a fine, citing a lack of evidenced harm and security improvements the department has made since the incident. A formal reprimand was issued instead, accompanied by the regulator's published statement.",
+      "impact": "The case shows that long-unpatched flaws in government systems can carry regulatory consequences even without proven harm. It also highlights a debate over whether reprimands deter public-sector negligence, as breaches affecting millions draw lighter outcomes than many corporate GDPR penalties.",
+      "url": "https://www.mlex.com/mlex/data-privacy-security/articles/2569212/uk-tax-authority-reprimanded-over-cyberattack-exposing-data-of-8-5-million-people"
     }
   ]
 }
